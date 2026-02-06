@@ -1,0 +1,12 @@
+   Compiling tauri-app v0.1.0 (/Users/sahilkhanna/Desktop/Autobuilder/src-tauri)
+warning: use of deprecated function `aws_config::from_env`: Use the `aws_config::defaults` function. If you don't care about future default behavior changes, you can continue to use this function by enabling the `behavior-version-latest` feature. Doing so will make this deprecation notice go away.
+  --> src/commands.rs:36:30
+   |
+36 | ...ig::from_env()
+   |        ^^^^^^^^
+   |
+   = note: `#[warn(deprecated)]` on by default
+
+warning: `tauri-app` (lib) generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 6.83s
+     Running `target/debug/tauri-app`

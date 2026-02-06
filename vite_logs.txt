@@ -1,0 +1,24 @@
+
+> tauri-app@0.1.0 dev
+> vite --host 127.0.0.1
+
+
+  VITE v7.3.1  ready in 127 ms
+
+  ➜  Local:   http://127.0.0.1:1420/
+  ➜  press h + enter to show help
+11:40:06 PM [vite] (client) hmr update /src/App.tsx, /src/components/WelcomeScreen.tsx, /src/components/QuestionnaireModal.tsx, /src/components/ProjectView.tsx, /src/components/BrandKitSelector.tsx, /src/components/SettingsModal.tsx, /src/components/FileExplorer.tsx, /src/components/chat/LogsPanel.tsx, /src/components/preview/PreviewPanel.tsx, /src/components/chat/ChatPanel.tsx, /src/index.css
+11:43:47 PM [vite] (client) hmr update /src/index.css, /src/App.tsx, /src/components/WelcomeScreen.tsx, /src/components/QuestionnaireModal.tsx, /src/components/ProjectView.tsx, /src/components/BrandKitSelector.tsx, /src/components/SettingsModal.tsx, /src/components/FileExplorer.tsx, /src/components/chat/LogsPanel.tsx, /src/components/preview/PreviewPanel.tsx, /src/components/chat/ChatPanel.tsx
+11:43:54 PM [vite] (client) hmr update /src/index.css, /src/App.tsx, /src/components/WelcomeScreen.tsx, /src/components/QuestionnaireModal.tsx, /src/components/ProjectView.tsx, /src/components/BrandKitSelector.tsx, /src/components/SettingsModal.tsx, /src/components/FileExplorer.tsx, /src/components/chat/LogsPanel.tsx, /src/components/preview/PreviewPanel.tsx, /src/components/chat/ChatPanel.tsx
+11:52:31 PM [vite] (client) hmr update /src/App.tsx, /src/components/WelcomeScreen.tsx, /src/components/QuestionnaireModal.tsx, /src/components/ProjectView.tsx, /src/components/BrandKitSelector.tsx, /src/components/SettingsModal.tsx, /src/components/FileExplorer.tsx, /src/components/chat/LogsPanel.tsx, /src/components/preview/PreviewPanel.tsx, /src/components/chat/ChatPanel.tsx, /src/index.css
+11:52:42 PM [vite] (client) hmr update /src/App.tsx, /src/components/WelcomeScreen.tsx, /src/components/QuestionnaireModal.tsx, /src/components/ProjectView.tsx, /src/components/BrandKitSelector.tsx, /src/components/SettingsModal.tsx, /src/components/FileExplorer.tsx, /src/components/chat/LogsPanel.tsx, /src/components/preview/PreviewPanel.tsx, /src/components/chat/ChatPanel.tsx, /src/index.css
+11:52:58 PM [vite] (client) hmr update /src/components/ProjectView.tsx, /src/index.css
+11:53:03 PM [vite] (client) hmr update /src/components/BrandKitSelector.tsx, /src/index.css
+11:53:30 PM [vite] (client) hmr update /src/index.css
+11:54:08 PM [vite] (client) hmr update /src/App.tsx, /src/index.css
+11:54:14 PM [vite] (client) hmr update /src/App.tsx, /src/index.css
+11:54:14 PM [vite] (client) hmr update /src/App.tsx, /src/index.css
+12:00:21 AM [vite] (client) hmr update /src/components/WelcomeScreen.tsx, /src/index.css
+12:00:56 AM [vite] (client) hmr update /src/index.css, /src/components/ProjectHistory.tsx
+12:04:25 AM [vite] (client) hmr update /src/index.css, /src/components/ProjectHistory.tsx
+12:05:51 AM [vite] (client) hmr update /src/index.css, /src/components/ProjectHistory.tsx
